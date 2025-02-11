@@ -17,6 +17,6 @@ Loppify es una plataforma web diseñada para conectar consumidores con restauran
 
 ---
 
-🛠️ **Repositorio:** [Enlace al código fuente](#)  
+🛠️ **Repositorio:** [Enlace al código fuente](https://github.com/UPT-FAING-EPIS/proyecto-si982-2024-rec-u2-proyecto_w2u2_salinas_condori)  
 📖 **Documentación:** [Wiki del proyecto](#)  
 
