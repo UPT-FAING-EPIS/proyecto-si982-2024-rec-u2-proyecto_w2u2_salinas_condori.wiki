@@ -9,6 +9,12 @@ Loppify es una plataforma web diseñada para conectar consumidores con restauran
 
 💡 **Objetivo:** Facilitar la compra y venta de alimentos excedentes, beneficiando tanto a los comercios como a los consumidores.  
 
+📌 **¿Qué encontrarás en esta Wiki?**  
+- 📖 **[Índice](Índice)** - Mapa general de la documentación.  
+- 📝 **[Introducción](Introduccion)** - Conceptos clave del proyecto.  
+- 🔍 **[Vista general del producto](Vista-general-del-producto)** - Objetivos y funcionalidades.  
+- 📊 **[Estudio de factibilidad](Estudio-de-factibilidad)** - Análisis técnico y financiero.  
+
 ---
 
 🛠️ **Repositorio:** [Enlace al código fuente](#)  
